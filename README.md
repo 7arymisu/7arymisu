@@ -9,7 +9,7 @@ class Taryn:
     interests: list = field(default_facotry=lambda: ["Robotics", "Data Science", "ML", "Cybersecurity"])
     location: str = "New York, NY"
 
-    languages: list = field(default_factory=lambda: ["Python", "Java", "HTML", "CSS"])
+    languages: list = field(default_factory=lambda: ["Python", "Java", "C", "C++", "HTML/CSS"])
     frameworks: list = field(default_factory=lambda: ["Processing"])
     toolkit: list = field(default_factory=lambda: ["Git", "VSCode", "Vim"])
 ```

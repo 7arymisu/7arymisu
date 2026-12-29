@@ -6,7 +6,7 @@ class Taryn:
     name: str = "Taryn"
     pronouns: str = "he/him"
     status: str = "Student at Stuyvesant High School"
-    interests: list = field(default_facotry=lambda: ["Robotics", "Data Science", "ML", "Cybersecurity"])
+    interests: list = field(default_factory=lambda: ["Robotics", "Data Science", "ML", "Cybersecurity"])
     location: str = "New York, NY"
 
     languages: list = field(default_factory=lambda: ["Python", "Java", "C", "C++", "HTML/CSS"])
